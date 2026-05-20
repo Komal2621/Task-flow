@@ -148,34 +148,7 @@ The project is deployed on Railway cloud platform and connected with MongoDB Atl
 
 ---
 
-## Installation Steps
 
-1. Clone the Repository
-
-git clone https://github.com/Aaru0012/Task-flow
-2. Navigate to Project Folder
-
-cd team-task-manager
-
-3. Install Dependencies
-
-npm install
-
-4. Create .env File
-
-PORT=5000
-MONGO_URI=your_mongodb_connection
-JWT_SECRET=your_secret_key
-
-5. Run the Project
-
-npm run dev
-
-6. Open Browser
-
-http://localhost:5000
-
----
 
 ## Learning Outcomes
 
